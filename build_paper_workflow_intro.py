@@ -361,7 +361,7 @@ def slide_2_overview():
                  font_size=32, bold=True, color=COL_ZINC_100,
                  font_name="Helvetica")
     add_text_box(slide, Inches(0.5), Inches(1.45), Inches(12), Inches(0.4),
-                 "能从一句话想法跑到可投稿全文 —— 全程沉淀在可审计的工作区，可断点续跑",
+                 "从研究想法到带复现包的初稿，全程沉淀在可审计的工作区，可断点续跑",
                  font_size=14, color=COL_ZINC_400, font_name="PingFang SC")
 
     # 4 个模块区

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="100%" role="img" aria-label="Paper-WorkFlow 全流程流水线：从一句话 idea 到可投稿全文，Stage 0 到 9">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="100%" role="img" aria-label="Paper-WorkFlow 全流程流水线：从研究想法到带复现包的初稿，Stage 0 到 9">
 <defs>
 <radialGradient id="bg" cx="50%" cy="22%" r="95%"><stop offset="0%" stop-color="#0D1226"/><stop offset="55%" stop-color="#0A0F22"/><stop offset="100%" stop-color="#070B1A"/></radialGradient>
 <linearGradient id="rail" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#6366F1"/><stop offset="36%" stop-color="#10B981"/><stop offset="66%" stop-color="#0EA5E9"/><stop offset="100%" stop-color="#F43F5E"/></linearGradient>
@@ -347,7 +347,7 @@
 </g>
 <text x="640.0" y="58" text-anchor="middle" fill="#646C90" font-size="14" letter-spacing="6" font-weight="600">META-ORCHESTRATOR · STAGE 0 → 9 · 经管 / 社科实证论文全流程</text>
 <text x="640.0" y="104" text-anchor="middle" fill="url(#title)" font-size="48" font-weight="800" letter-spacing="1">Paper-WorkFlow</text>
-<text x="640.0" y="140" text-anchor="middle" fill="#9AA3C7" font-size="19" font-weight="500">从一句话 idea，到可投稿全文 · 一条会自己编排的研究流水线</text>
+<text x="640.0" y="140" text-anchor="middle" fill="#9AA3C7" font-size="19" font-weight="500">从研究想法，到带复现包的初稿 · 每个决策点由你拍板</text>
 <line x1="142" y1="255" x2="1138" y2="255" stroke="url(#rail)" stroke-width="6" stroke-linecap="round" opacity="0.28" filter="url(#soft)"/>
 <line x1="142" y1="255" x2="1138" y2="255" stroke="url(#rail)" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/>
 <line x1="142" y1="255" x2="1138" y2="255" stroke="url(#rail)" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 16"><animate attributeName="stroke-dashoffset" from="0" to="-18" dur="0.9s" repeatCount="indefinite"/></line>
