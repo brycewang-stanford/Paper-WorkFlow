@@ -124,8 +124,8 @@ flowchart TD
     A --> B --> C
     C --> QG{"Draft Quality Gate<br/>7-dimension scorecard"}
     QG -.->|below bar · auto-rework| C
-    QG ==>|pass = submission-ready draft| D
-    D --> PAPER(["Submission-ready paper · main.tex + package"]):::io
+    QG ==>|pass = draft that cleared the gate| D
+    D --> PAPER(["Manuscript and submission materials · main.tex + package"]):::io
 
     classDef io fill:#4F46E5,stroke:#312E81,color:#fff,font-weight:bold;
     classDef gate fill:#FFF7ED,stroke:#D97706,color:#7C2D12,font-weight:bold,stroke-width:2px;
@@ -137,7 +137,7 @@ flowchart TD
 ```
 
 > [!IMPORTANT]
-> **Two hard gates, not vibes.** A Method Gate fires after Stage 3 (identification + robustness) and a Draft Quality Gate after Stage 7 (writing + reproducibility). Either failure routes back to the weakest stage automatically — passing both is what "submission-ready" means here. Stage 0 (Intake & Setup) runs silently up front: workspace, entry routing, interaction tier, state file.
+> **Two hard gates, not vibes.** A Method Gate fires after Stage 3 (identification + robustness) and a Draft Quality Gate after Stage 7 (writing + reproducibility). Either failure routes back to the weakest stage automatically. Passing both means the draft cleared the workflow's own checks; the author still reviews it before any submission. Stage 0 (Intake & Setup) runs silently up front: workspace, entry routing, interaction tier, state file.
 
 ## Why an Orchestrator, Not Another Writing Tool
 
@@ -274,7 +274,7 @@ The interaction mode controls **how often it stops to ask you**:
 
 | Mode | Meaning |
 |---|---|
-| `auto` | Runs without mid-stage approval and reports at final delivery |
+| `auto` | Unattended run that reports at final delivery; the author must review the output before any submission |
 | `stage-confirm` | Recommended default; each stage ends with a summary card and waits for approval |
 | `interactive` | Lets each underlying skill use its native approval flow |
 
@@ -604,9 +604,9 @@ This package is released under the [MIT License](LICENSE). Child skills from mix
 
 <br/>
 
-### From a one-line idea to a submission-ready manuscript
+### From a research idea to a draft with a replication package
 
-<sub>Let the pipeline run the hundred steps in between. If it helps, please drop a ⭐ Star.</sub>
+<sub>The pipeline orchestrates the steps in between, and you make the call at every decision point. If it helps, please drop a ⭐ Star.</sub>
 
 <br/>
 

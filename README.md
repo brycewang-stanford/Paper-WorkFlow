@@ -114,8 +114,8 @@ flowchart TD
     A --> B --> C
     C --> QG{"初稿质量门<br/>7 维评分卡 · 达标才放行"}
     QG -.->|未达标 · 自动回炉| C
-    QG ==>|达标 = 可投稿级初稿| D
-    D --> PAPER(["可投稿全文 · main.tex + 投稿包"]):::io
+    QG ==>|达标 = 通过质量门的初稿| D
+    D --> PAPER(["稿件与投稿材料 · main.tex + 投稿包"]):::io
 
     classDef io fill:#4F46E5,stroke:#312E81,color:#fff,font-weight:bold;
     classDef gate fill:#FFF7ED,stroke:#D97706,color:#7C2D12,font-weight:bold,stroke-width:2px;
@@ -306,7 +306,7 @@ git clone https://github.com/brycewang-stanford/Paper-WorkFlow.git
 
 | 交互模式 | 含义 |
 |---|---|
-| `全自动` | 无人值守，只在最终交付时汇报 |
+| `全自动` | 无人值守运行，只在最终交付时汇报；产出须经作者逐项审阅后才能用于投稿 |
 | `阶段确认`（推荐） | 每阶段末给摘要卡，等你放行再进下一阶段 |
 | `全程交互` | 每个子 skill 跑自己原生的逐项审批，投稿前终版用 |
 
@@ -660,9 +660,9 @@ Paper-WorkFlow 是 [Auto-Empirical-Research-Skills](https://github.com/brycewang
 
 <br/>
 
-### 从一句话想法到可投稿全文
+### 从研究想法到带复现包的初稿
 
-<sub>让流水线替你跑完中间那一百步。如果它帮到你，欢迎点个 ⭐ Star。</sub>
+<sub>流水线编排中间的步骤，每个决策点仍由你拍板。如果它帮到你，欢迎点个 ⭐ Star。</sub>
 
 <br/>
 
