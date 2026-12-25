@@ -89,6 +89,7 @@ playbook 指定的工作区子目录落盘即可。
 | 1 | 目标期刊口味扫描 | **`67/journal-digest`** | `09-meleantonio-awesome-econ-ai-stuff` |
 | 2 | 取数 | **`67/data-fetcher`** | `57-dgunning-edgartools`(SEC/EDGAR)、`58-charlescoverdale-econstack`、`mcp__fred-mcp-server`、FRED/WRDS |
 | 2 | 清洗 | **`67/data-cleaning`** | `66/codebook-pass` |
+| 2.5 | 识别可行性（用什么设计、比较组是否可信、能否识别） | **`75-brycewang-identification-strategy/identification-strategy`** → `00_meta/design_card.json` | 设计已定、只需按顶刊标准审查时用 `50` `aer-identification`；未安装时用 `threats-to-validity.md` 人工论证 |
 | 3 | DiD | **`67/did-analysis`** | `10-Jill0099-causal-inference-mixtape`、`13-scunning1975-MixtapeTools`、StatsPAI `auto_did`/`callaway_santanna`/`sun_abraham`、methods pack 的交错 DiD 证据包 |
 | 3 | IV/2SLS | **`67/iv-estimation`** | StatsPAI `auto_iv`/`ivreg`/`anderson_rubin_ci` |
 | 3 | RDD | **`67/rdd-analysis`** | StatsPAI `rdrobust`/`rdbwselect`/`rddensity`、`rdrobust` 官方包 |

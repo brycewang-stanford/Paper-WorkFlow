@@ -187,6 +187,15 @@ Stage 5 写 related work 时"文献综述薄弱"再找一遍、Stage 9 `referenc
 `python3 scripts/check_workspace_gates.py <workspace> --preconditions 2_5` 检查当前阶段输入；
 正式预注册可在采集数据前完成，不必等到此阶段。
 
+**先判识别，再锁设定**：主设计尚未确定、或只有方法名没有分配机制的论证时，先调用
+`75-brycewang-identification-strategy/identification-strategy`，把事实表存为 `00_meta/design_facts.json`、
+设计卡存为 `00_meta/design_card.json`。`check_design_card.py` 在 `pw exit 2.5` 与 `pw exit 3` 校验：
+- `proceed` / `proceed-with-limits`：可锁设定；`primary_design` 必须与卡片一致，`claim_limit` 带入论文；
+- `need-facts`：先补事实（最多三问交用户），不得估计；
+- `not-identified`：不得做因果估计；换数据、变异或比较组后重判，或登记 `primary_design: descriptive` 改做描述性研究。
+
+该 skill 未安装时不造空卡，按 [`threats-to-validity.md`](threats-to-validity.md) 人工论证并在 `design_register.md` 写明；缺卡只提示，不阻断。
+
 **execute**：实例化 [`templates/preregistration.md`](../templates/preregistration.md)。新研究锁定主估计量、
 样本、控制、固定效应、聚类、多重检验、主次 outcome 和计划稳健性，写真实时间及版本。
 已有结果用 `analysis_mode: retrospective`，披露 prior_results_seen / analysis_history /

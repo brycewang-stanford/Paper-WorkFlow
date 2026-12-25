@@ -257,6 +257,16 @@ REGISTRY: list[dict] = [
         ),
     },
     {
+        "path": "scripts/check_design_card.py",
+        "argv": ["--selftest"],
+        "layer": RUNTIME,
+        "enforces": (
+            "Design card: a design judged undecided or not identified blocks causal estimation, "
+            "the pre-registered design is the one on the card, controls are settled as "
+            "pre-treatment, and every diagnostic says what happens if it fails."
+        ),
+    },
+    {
         "path": "scripts/check_spec_search_ledger.py",
         "argv": ["--selftest"],
         "layer": RUNTIME,

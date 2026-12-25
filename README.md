@@ -8,7 +8,7 @@
 
 ![Pipeline](https://img.shields.io/badge/pipeline-Stage_0%E2%80%939-4F46E5?style=flat&labelColor=0D1117)
 ![Gates](https://img.shields.io/badge/gates-method_%2B_draft_quality-4F46E5?style=flat&labelColor=0D1117)
-[![Rigor](https://img.shields.io/badge/rigor-43%2F43_executable_gates-16A34A?style=flat&labelColor=0D1117)](RIGOR.md)
+[![Rigor](https://img.shields.io/badge/rigor-44%2F44_executable_gates-16A34A?style=flat&labelColor=0D1117)](RIGOR.md)
 [![CI](https://github.com/brycewang-stanford/Paper-WorkFlow/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/brycewang-stanford/Paper-WorkFlow/actions/workflows/ci.yml)
 ![State](https://img.shields.io/badge/state-schema_v14-4F46E5?style=flat&labelColor=0D1117)
 ![Type](https://img.shields.io/badge/type-meta--orchestrator-4F46E5?style=flat&labelColor=0D1117)
@@ -202,6 +202,7 @@ PDF 讲义里的技能地图已经合并到当前 README：`Paper-WorkFlow` 自�
 
 | 研究级标准 | 管什么（reviewer 会盯的） | 在哪生效 | 标准文件 |
 |---|---|---|---|
+| 设计卡 | 估计之前先判断设计能否识别目标效应；判为「不可识别」或「缺关键事实」时不得做因果估计；预注册的主设计须与卡片一致 | Stage 2.5 出口、Stage 3 出口 | [stage-playbook.md § Stage 2.5](references/stage-playbook.md) + `00_meta/design_card.json` |
 | 设定搜索台账 | Agent 跑过的每个设定都记一行；搜出来的设定不得悄悄升为主结果；正文披露实际跑了多少个设定，主结果 p 值附带按搜索规模校正的上界。Agent 让岔路变便宜，这一层让岔路可计数 | Stage 3 出口、Stage 9 终审 | [design-risk-ledger.md § Specification-Search Ledger](references/design-risk-ledger.md) + `03_analysis/spec_search_ledger.csv` |
 | 样本与 estimand 审计 | 样本流失、变量构造、missingness/balance/overlap、cluster/weights 是否支撑目标 estimand | Stage 2→3 · 方法闸门 | [`empirical-audit.md`](references/empirical-audit.md) |
 | 方法证据标准 | 识别设计注册、按方法的最低证据包、稳健性矩阵、复现脚本 | Stage 3 · 方法闸门 | [`research-grade-methods.md`](references/research-grade-methods.md) |
@@ -477,6 +478,7 @@ Paper-WorkFlow/
 │   ├── check_cn_claim_audit.py       # 中文数据源/期刊 claim 台账（_verification_log/）审计闸门
 │   ├── check_review_scorecard.py     # Draft Quality Gate 评分卡 L1/L2 机械校验
 │   ├── check_preregistration.py      # 预注册锁与 exploratory 标注校验
+│   ├── check_design_card.py          # 设计卡闸门：未识别 / 未定的设计不得进入因果估计
 │   ├── check_spec_search_ledger.py   # Agent 设定搜索台账：岔路计数与披露
 │   ├── check_manuscript_numbers.py   # 稿件数字锚定 + Stage 6→7 改写零漂移 + Stage 8→9 排版零漂移闸门
 │   ├── assemble_manuscript_docx.py   # 正文+表+图+参考文献 → 一份 Word 全文定稿（pandoc 或零依赖内置写入器）

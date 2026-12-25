@@ -62,6 +62,8 @@ STAGE_EXIT_GATES: dict[str, list[Gate]] = {
     "1L": [BASE_GATE],
     "2": [BASE_GATE],
     "2_5": [
+        ("scripts/check_design_card.py", [WS],
+         "no estimation on a design the card calls undecided or not identified"),
         ("scripts/check_preregistration.py", [WS],
          "the primary specification is locked before any estimate exists"),
         BASE_GATE,
@@ -71,6 +73,8 @@ STAGE_EXIT_GATES: dict[str, list[Gate]] = {
          "what actually ran is recorded, not what was hoped for"),
         ("scripts/check_preregistration.py", [WS],
          "results now exist -> the lock must predate them"),
+        ("scripts/check_design_card.py", [WS],
+         "the design that was estimated is still the design on the card"),
         ("scripts/check_spec_search_ledger.py", [WS],
          "every specification the agent ran is counted, and the count is disclosed"),
         ("scripts/check_method_gate_card.py", [WS],
